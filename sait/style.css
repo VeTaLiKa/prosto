@@ -1,0 +1,41 @@
+* {
+     box-sizing: border-box;
+     padding: 0;
+     margin: 0;
+     font-family: "Jost", sans-serif;
+     text-decoration: none;
+     list-style: none;
+     border: none;
+     user-select: none;
+     scroll-behavior: smooth;
+}
+
+
+:root{
+    --main-color: #4B4B4B;
+    --text-color-1: #FFF;
+    --text-color-2: #141024;
+    --text-color-2-opacity: #14102470;
+    --accient-color: #F9F9F9;
+    font-size: 62.5%;
+}
+
+
+.header {
+    background-color: #4B4B4B;
+    width: 1440px;
+    height: 127px;
+}
+.header__shapka {
+    display: flex;
+    justify-content: space-between
+}
+.name__shapka {
+    align-items: start;
+}
+.btn__1 {
+}
+.btn__2 {
+}
+.btn__3 {
+}
